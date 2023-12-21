@@ -1,0 +1,8 @@
+Welcome to the [BrickPico](https://github.com/tjko/brickpico) wiki!
+
+This is the site for "official" documentation on BrickPico.
+
+
+* [Command Reference](https://github.com/tjko/brickpico/blob/main/commands.md)
+* [BrickPico Web Interface](BrickPico-Web-Interface) - WiFi Network Setup
+* [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
