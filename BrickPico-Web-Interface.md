@@ -127,4 +127,39 @@ $ curl http://192.168.1.200/status.json
 }
 ```
 
+## Automated Control
+It is possible to use scripts/programs to control BrickPico remotely via the web interface.
+
+Operation|URL|Notes
+---------|---|-----
+All Outputs ON|/cgi?pwrall=1|Turns on all outputs.
+All Outputs OFF|/cgi?pwrall=0|Turns off all outputs.
+Single Output ON|/cgi?pwrXX=1|Turn on output XX. (valid range for "XX": 01..08 or 01..16)
+Single Output OFF|/cgi?pwrXX=0|Turn off output XX.
+Set Output PWM (Brightness)|/cgi?pwmXX=n|Set output XX PWM (duty-cycle) to n%.
+
+To make changes make GET request to appropriate URL.
+
+### Examples
+
+Turn all outputs OFF:
+```
+$ curl http://192.168.1.200/cgi?pwrall=0
+```
+
+Turn all outputs ON:
+```
+$ curl http://192.168.1.200/cgi?pwrall=1
+```
+
+Set output 2 to 25% duty cycle (brightness):
+```
+$ curl http://192.168.1.200/cgi?pwm02=25
+```
+
+Turn on output 2:
+```
+$ curl http://192.168.1.200/cgi?pwr02=1
+```
+
 
