@@ -60,21 +60,14 @@ URL: http://x.x.x.x/status.csv
 For example:
 ```
 $ curl http://192.168.1.200/status.csv
-fan1,"CPU Fan",606,20.20,35.0
-fan2,"Rear Exhaust",483,16.10,31.5
-fan3,"unused",0,0.00,35.0
-fan4,"unused",0,0.00,35.0
-fan5,"Front Intake 1",519,17.30,35.0
-fan6,"Front Intake 2",456,15.20,35.0
-fan7,"Top Exhaust 1",474,15.80,22.8
-fan8,"Top Exhaust 2",462,15.40,22.8
-mbfan1,"CPU Fan",606,20.20,35.0
-mbfan2,"Chassis Fan 1",483,16.10,35.0
-mbfan3,"Chassis Fan 2",519,17.30,35.0
-mbfan4,"Chassis Fan 3",474,15.80,35.0
-sensor1,"Intake Air",23.6
-sensor2,"Exhaust Air",29.0
-sensor3,"RPi Pico",28.2
+output1,"Main Lights",62,ON
+output2,"Engine Lights",42,ON
+output3,"Interior Lights",15,ON
+output4,"Weapons",100,ON
+output5,"Unused",15,OFF
+output6,"Unused",15,OFF
+output7,"Unused",15,OFF
+output8,"Unused",15,OFF
 
 ```
 
@@ -90,92 +83,46 @@ For example:
 ```
 $ curl http://192.168.1.200/status.json
 {
-	"fans":	[{
-			"fan":	1,
-			"name":	"CPU Fan",
-			"rpm":	606,
-			"frequency":	20.200000763000000,
-			"duty_cycle":	35
+	"outputs":	[{
+			"output":	1,
+			"name":	"Main Lights",
+			"duty_cycle":	62,
+			"state":	"ON"
 		}, {
-			"fan":	2,
-			"name":	"Rear Exhaust",
-			"rpm":	480,
-			"frequency":	16,
-			"duty_cycle":	31.5000000000000
+			"output":	2,
+			"name":	"Engine Lights",
+			"duty_cycle":	42,
+			"state":	"ON"
 		}, {
-			"fan":	3,
-			"name":	"unused",
-			"rpm":	0,
-			"frequency":	0,
-			"duty_cycle":	35
+			"output":	3,
+			"name":	"Interior Lights",
+			"duty_cycle":	15,
+			"state":	"ON"
 		}, {
-			"fan":	4,
-			"name":	"unused",
-			"rpm":	0,
-			"frequency":	0,
-			"duty_cycle":	35
+			"output":	4,
+			"name":	"Weapons",
+			"duty_cycle":	100,
+			"state":	"ON"
 		}, {
-			"fan":	5,
-			"name":	"Front Intake 1",
-			"rpm":	516,
-			"frequency":	17.200000763000000,
-			"duty_cycle":	35
+			"output":	5,
+			"name":	"Unused",
+			"duty_cycle":	15,
+			"state":	"OFF"
 		}, {
-			"fan":	6,
-			"name":	"Front Intake 2",
-			"rpm":	450,
-			"frequency":	15,
-			"duty_cycle":	35
+			"output":	6,
+			"name":	"Unused",
+			"duty_cycle":	15,
+			"state":	"OFF"
 		}, {
-			"fan":	7,
-			"name":	"Top Exhaust 1",
-			"rpm":	468,
-			"frequency":	15.600000381000000,
-			"duty_cycle":	22.7500000000000
+			"output":	7,
+			"name":	"Unused",
+			"duty_cycle":	15,
+			"state":	"OFF"
 		}, {
-			"fan":	8,
-			"name":	"Top Exhaust 2",
-			"rpm":	459,
-			"frequency":	15.300000191000000,
-			"duty_cycle":	22.7500000000000
-		}],
-	"mbfans":	[{
-			"mbfan":	1,
-			"name":	"CPU Fan",
-			"rpm":	606,
-			"frequency":	20.200000763000000,
-			"duty_cycle":	35
-		}, {
-			"mbfan":	2,
-			"name":	"Chassis Fan 1",
-			"rpm":	480,
-			"frequency":	16,
-			"duty_cycle":	35
-		}, {
-			"mbfan":	3,
-			"name":	"Chassis Fan 2",
-			"rpm":	516,
-			"frequency":	17.200000763000000,
-			"duty_cycle":	35
-		}, {
-			"mbfan":	4,
-			"name":	"Chassis Fan 3",
-			"rpm":	468,
-			"frequency":	15.600000381000000,
-			"duty_cycle":	35
-		}],
-	"mbfans":	[{
-			"sensor":	1,
-			"name":	"Intake Air",
-			"temperature":	22.925205231000000
-		}, {
-			"sensor":	2,
-			"name":	"Exhaust Air",
-			"temperature":	28.996854782000000
-		}, {
-			"sensor":	3,
-			"name":	"RPi Pico",
-			"temperature":	28.244960785000000
+			"output":	8,
+			"name":	"Unused",
+			"duty_cycle":	15,
+			"state":	"OFF"
 		}]
 }
 ```
