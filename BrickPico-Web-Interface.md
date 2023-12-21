@@ -2,7 +2,7 @@
 
 If a [Raspberry Pi Pico W](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html) is installed on BrickPico PCB then there is basic Web Interface available for monitoring.
 
-<img width="500" alt="brickpico-web" src="https://user-images.githubusercontent.com/1075726/221393141-ee6234fd-86df-4fe2-ba89-3f5a4fad3a1b.png">
+<img width="500" alt="brickpico-web" src="https://github.com/tjko/brickpico/blob/main/images/brickpico-web-small.png?raw=true">
 
 
 ## Configuring WiFi
