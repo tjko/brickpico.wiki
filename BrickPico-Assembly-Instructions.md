@@ -62,8 +62,14 @@ Next we'll want to install pin headers (and socket).
 
 ## 3. Install Power Connectors
 
+Next install power connectors. These may be easiest to install one by one.
 
+1) Place connector on the PCB.
+2) Solder one leg only.
+3) Re-align part by remelting solder and pushing connector to its place (make sure its aligned correctly)
+4) Solder remaining legs.
 
+![assembly-final](https://github.com/tjko/brickpico/assets/1075726/e14c6189-ac10-4fbc-b763-4a22b48f243c)
 
 
 ## 4. Install headers for Pico
