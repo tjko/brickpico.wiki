@@ -1,6 +1,5 @@
-Welcome to the [BrickPico](https://github.com/tjko/brickpico) wiki!
+## Welcome to the [BrickPico](https://github.com/tjko/brickpico) wiki!
 
-![Falcon Lights](https://github.com/tjko/brickpico/blob/main/images/falcon-lights-small.jpg)
 
 This is the site for "official" documentation on BrickPico.
 
@@ -10,3 +9,4 @@ This is the site for "official" documentation on BrickPico.
 * [Web Interface](BrickPico-Web-Interface) - WiFi Network Setup
 * [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
 
+![Falcon Lights](https://github.com/tjko/brickpico/blob/main/images/falcon-lights-small.jpg)
