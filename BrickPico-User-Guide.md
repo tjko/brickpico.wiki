@@ -36,3 +36,20 @@ D33|OUTPUT 6|Indicates that output 6 is on.
 D35|OUTPUT 7|Indicates that output 7 is on.
 D27|OUTPUT 8|Indicates that output 8 is on.
 
+
+# Powering BrickPico
+
+BrickPico (unit itself) needs "12V" DC power supply.
+
+- DC Input voltage range: 7-15 V
+- DC Input nominal current (at 12V):
+  - BrickPico-08: 1A
+  - BrickPico-16: 2A
+
+There is two power connectors to choose from:
+- DC Barrel Plug (5.5mm/2.1mm) [JP1]
+- Screw Terminal Blog (for connecting bare wired) [JP2]
+
+
+
+
