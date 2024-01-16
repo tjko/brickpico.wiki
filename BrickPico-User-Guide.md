@@ -39,7 +39,7 @@ D27|OUTPUT 8|Indicates that output 8 is on.
 
 # Powering BrickPico
 
-BrickPico (unit itself) needs "12V" DC power supply.
+BrickPico (unit itself) needs DC power supply. Recommended power supply voltage is 12V (DC), this allows relatively long power cable without voltage drop being an issue. When not using very long power cable, 9V (DC) power supply can work fine as well.
 
 - DC Input voltage range: 7-15 V
 - DC Input nominal current (at 12V):
@@ -50,6 +50,56 @@ There is two power connectors to choose from:
 - DC Barrel Plug (5.5mm/2.1mm) [JP1]
 - Screw Terminal Blog (for connecting bare wired) [JP2]
 
+# Installing/Upgrading Firmware
+
+Latest pre-compiled firmware image can be found here: [Releases](https://github.com/tjko/brickpico/releases)
+
+## Selecting Firmware Image
+
+Each release (zip file) contains multiple different firmware files. Make sure to select firmware for the board you're using and for the pico model ("pico_w" if using Pico W).
+
+Firmware file names have format: brickpico-<board_model>-<pico_model>.uf2
+
+```
+brickpico-08-pico.uf2
+brickpico-08-pico_w.uf2
+brickpico-16-pico.uf2
+brickpico-16-pico_w.uf2
+```
+
+## Installing New Firmware Image
+
+Firmware installation steps:
+
+- Connect Pico to a computer using Micro USB cable.
+- Boot Pico into UF2 bootloader. This can be done in two ways:
+  - Press and hold ```BOOTSEL``` button and then press and release ```RESET``` button.
+  - Issue command: SYS:UPGRADE
+- Copy firmware file to the USB mass storage device that appears.
+- As soon as firmware copy is complete, Pico will reboot and run the BrickPico firmware.
+
+
+# Installation
+
+BrickPico has 4 mounting holes that or grounded, so it is generally safe to mount it directly to a metal enclosure using metal screws/mounting posts. But it is fine to use plastic mounting posts/screws if desired.
+
+![falcon-back-small](https://github.com/tjko/brickpico/assets/1075726/d1b14225-2791-4a39-9103-44ebe0e7b94b)
+
+## Connections
+
+When installing BrickPico in a display (or inside a larger LEGO model), following connections are typically needed:
+
+- DC Power (this can be either bare two conductor wire or ready made power cable with DC Barrel Jack).
+- Connect various lights to output connectors.
+
+Note, each output (channel) has three different connectors:
+- JST SUR (0.8mm): This is what most LEGO Light Kits use (Light My Bricks, etc.)
+- JST SRS (1.0mm): This is larger connector that some LEGO Light Kits use (BrickStuff "large" connector)
+- 0.1" (2.54mm) "Dupont" header
 
 
 
+
+
+
+First step is t
