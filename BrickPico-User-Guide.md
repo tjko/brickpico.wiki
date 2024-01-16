@@ -120,6 +120,21 @@ To validate that connection is working we can issue ```*IDN?``` SCPI command to 
 
 #### Using PuTTY
 
+Using PuTTY makes connecting to BrickPco console rather easy. Just need to set COM port and baudrate (115200).
+
+In this example BrickPico got assigned "COM5" so we select COM5 as serial line and 115200 as speed:
+
+![brickpico-putty](https://github.com/tjko/brickpico/assets/1075726/cf9fdd60-9e48-45ec-8021-48afdf972c90)
+
+Additionally, enable local echo and editing under Terminal settings if you wish to see what you're typing when issuing commands:
+
+![putty-localecho](https://github.com/tjko/brickpico/assets/1075726/e7652f2b-b277-4b89-b79b-a41cd627eff9)
+
+Next click "Connect" to open serial console window:
+
+![brickpico-idn](https://github.com/tjko/brickpico/assets/1075726/9a65b197-4d89-4b18-9846-b0c61065a9fa)
+
+
 #### Using _tio_
 
 With tio we can specify speed (baud rate) from command line along with local echo.
