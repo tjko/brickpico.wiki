@@ -145,4 +145,22 @@ On Linux RaspberryPi Pico usually gets device name like /dev/ttyACM0, while on M
 
 
 
- 
+### Basic Configurations Steps
+
+After we have working connection to the device, we can start configuring it using.
+
+See [Command Reference](https://github.com/tjko/brickpico/blob/main/commands.md) for full list of available commands.
+
+#### Clear Any Existing Configuration
+
+First step should be to clear existing configuration (if any) from the device. So we start from a known default state.
+
+This can be done by issuing CONF:DEL command and then rebooting the unit by using *RST command:
+```
+CONF:DEL
+*RST
+```
+
+#### Name Unit and Outputs
+
+FIXME
