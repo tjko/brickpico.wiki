@@ -98,8 +98,13 @@ Note, each output (channel) has three different connectors:
 - 0.1" (2.54mm) "Dupont" header
 
 
+## Cabling
+
+Each output port is capable of supplying upto 200mA, which is typically more than enough to power entire LEGO Light Kit, but always
+check the power requirements.  BrickPico can be used to power/control multiple LEGO Light Kits (displays), or larger Ligtht Kit could be modified (split) into multiple separately controlled sections.
+
+If splitting pre-made Light Kits, its often necessary to obtain extra connecting ables and "expansion" boards to be able to split the existing kit to multiple smaller kits (that are then connected to output ports on BrickPico).
 
 
 
-
-First step is t
+ 
