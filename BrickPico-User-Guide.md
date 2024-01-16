@@ -106,5 +106,28 @@ check the power requirements.  BrickPico can be used to power/control multiple L
 If splitting pre-made Light Kits, its often necessary to obtain extra connecting ables and "expansion" boards to be able to split the existing kit to multiple smaller kits (that are then connected to output ports on BrickPico).
 
 
+## Configuring BrickPico
+
+To configure BrickPico USB connection is needed. So it may be good idea to configure BrickPico before installing it a display (etc.), or plan on leaving easy access to the USB port on BrickPico.
+
+### Connecting to BrickPico (serial) console
+
+First we need to get connected to the console. For this any terminal emulation program will do.
+
+On Windows PuTTY is one good option. On Linux and MacOS "tio" is easy to use.
+
+To validate that connection is working we can issue ```*IDN?``` SCPI command to request instrument to identify itself.
+
+#### Using PuTTY
+
+#### Using _tio_
+
+With tio we can specify speed (baud rate) from command line along with local echo.
+
+On Linux RaspberryPi Pico usually gets device name like /dev/ttyACM0, while on MacOS it gets name like /dev/cu.usbmodem833101.
+
+<img width="697" alt="tio" src="https://github.com/tjko/brickpico/assets/1075726/4c50461e-0035-4524-a990-c39c78a2d4e4">
+
+
 
  
