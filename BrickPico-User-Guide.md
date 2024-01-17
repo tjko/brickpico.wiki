@@ -151,6 +151,10 @@ After we have working connection to the device, we can start configuring it usin
 
 See [Command Reference](https://github.com/tjko/brickpico/blob/main/commands.md) for full list of available commands.
 
+
+Example configuration given here is based on installing (modified) light kit from _Light My Bricks_ on a _LEGO USC Millennium Falcon_ set.
+
+
 #### Clear Any Existing Configuration
 
 First step should be to clear existing configuration (if any) from the device. So we start from a known default state.
@@ -161,6 +165,73 @@ CONF:DEL
 *RST
 ```
 
-#### Name Unit and Outputs
 
-FIXME
+#### Initial Setup
+
+##### Local Echo
+
+If configuring BrickPico manually then it can be desirable to enable "local echo" feature, this causes BrikPico to echo all typed
+characters back, this allows seeing commands when typing them in. Note, if enabling local echo, then generally you won't want to have local echo enabled on terminal program (PuTTY, tio, ...).
+
+```
+SYS:ECHO ON
+```
+
+##### Default Logging Level
+
+By default BrickPico does not output any responses or error messages to commands. To be able to see information about system state, logging level can be adjusted using ```SYS:LOG``` command.
+
+Setting logging to "NOTICE" level provides feedback on failing commands, etc, while "INFO" provides more verbose information about system status and state changes.
+
+```
+SYS:LOG NOTICE
+```
+
+
+#### Name System and Outputs
+
+Next we will want to name our unit and the outputs.
+
+
+##### System Name
+
+First we set name for our system (BrickPico unit). This name shows up in the web UI.
+
+```
+SYS:NAME UCS Millennium Falcon
+```
+
+##### Output Names
+
+Next, we set names for the outputs we are going to be using (and mark any unused outputs as "Unused").
+
+```
+CONF:OUTPUT1:NAME Main Lights
+CONF:OUTPUT2:NAME Engine Lights
+CONF:OUTPUT3:NAME Interior Lights
+CONF:OUTPUT4:NAME Weapon Systems
+```
+
+
+#### Configure Default Brightnesses
+
+Each output "brightness" can be controlled. Now we set (power on) default brightness for each of the outputs.
+
+```
+CONF:OUTPUT1:PWM 60
+CONF:OUTPUT2:PWM 40
+CONF:OUTPUT3:PWM 15
+CONF:OUTPUT4:PWM 100
+```
+
+#### Configure Default Power (ON/OFF) State for Outputs
+
+If we wan't to have some outputs be on when system is powered on, this can be done as follows:
+
+```
+CONF:OUTPUT2:STATE ON
+```
+
+
+
+ 
