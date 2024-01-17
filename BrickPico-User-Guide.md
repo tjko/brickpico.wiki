@@ -268,3 +268,8 @@ CONF:TIMERS?
 ```
 
 
+### Network (WiFi) Configuration
+
+If using Pico W in FanPico, then it is possible connect unit to network.
+
+See [BrickPico Web Interface](https://github.com/tjko/brickpico/wiki/BrickPico-Web-Interface) wiki page for details on configuring network.
