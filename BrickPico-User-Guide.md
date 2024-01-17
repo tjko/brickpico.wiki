@@ -232,6 +232,12 @@ If we wan't to have some outputs be on when system is powered on, this can be do
 CONF:OUTPUT2:STATE ON
 ```
 
+#### Save Configuration
 
+After making changes to system configuration it must be saved (into flash memory on Pico/Pico W). Otherwise any changes made will be lost when unit is reset.
+
+```
+CONF:SAVE
+```
 
  
