@@ -240,4 +240,31 @@ After making changes to system configuration it must be saved (into flash memory
 CONF:SAVE
 ```
 
- 
+### Timer Configuration
+
+BrickPico has basic timer functionality allowing specifying rules to turn output(s) on/off at specified times.
+
+#### Adding Timer Rules
+
+Command [CONF:TIMERS:ADD](https://github.com/tjko/brickpico/blob/main/commands.md#configuretimersadd) is used to add timer events.
+
+Example (turn outputs 1 through 4 on 8pm on weekdays and 6pm weekends):
+```
+CONF:TIMERS:ADD 00 20 1-5 ON 1-4 Weekdays 8pm
+CONF:TIMERS:ADD 00 18 0,6 ON 1-4 Weekends 6pm
+```
+
+Example (turn all outputs off always at midight)
+```
+CONF:TIMERS:ADD 00 00 * OFF * All off at midnight
+```
+
+Verify current settings:
+```
+CONF:TIMERS?
+1: 00 20 1-5 ON 1-4 Weekdays 8m
+2: 00 18 0,6 ON 1-4 Weekends 6pm
+3: 00 00 0-6 OFF 1-8 All of at midnight
+```
+
+
