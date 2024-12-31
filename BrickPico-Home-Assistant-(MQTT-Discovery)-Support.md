@@ -65,21 +65,12 @@ SYS:MQTT:INT:STATUS 60
 
 ## Configure What Information to Send to Home Assistant
 
-Next we need to configure at least 1 or more data points to send to Home Assistant:
-
-Currently supported data points are:
-- SENSORS (temperature)
-- FANS (RPM and Duty Cycle)
-- MBFANS (RPM and Ducty Cycle)
+Next we need to configure at which outputs to expose to Home Assistant using ```SYS:MQTT:MASK:PWM``` command.
 
 
-
-For example here we send all three temperature sensors (1,2,3) and 5 of the 8 Fan RPM speeds (1,2,5,6,7) as well as all of the motherboard (MBFAN) PWM values or duty cycles (1,2,3,4) sent by motherboard:
-
+For example here we want first 4 outputs show up in Home Assistant:
 ```
-SYS:MQTT:MASK:TEMP 1-3
-SYS:MQTT:MASK:FANRPM 1-2,5-7
-SYS:MQTT:MASK:MBFANPWM 1-4
+SYS:MQTT:MASK:PWM 1-4
 ```
 
 
